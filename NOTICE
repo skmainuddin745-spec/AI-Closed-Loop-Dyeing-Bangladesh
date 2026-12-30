@@ -1,0 +1,21 @@
+AUTHORSHIP, COPYRIGHT & CRYPTOGRAPHIC PRIVATE-CORE PROVENANCE SEAL
+Public Showcase : https://github.com/skmainuddin745-spec/AI-Closed-Loop-Dyeing-Bangladesh
+Private Core    : AI-Closed-Loop-Dyeing-Bangladesh-Private (restricted access)
+Author          : SK Mainuddin (sk.mainuddin745@gmail.com)
+Copyright       : (c) 2026 SK Mainuddin. All Rights Reserved.
+Sealed UTC      : 2026-12-30T14:45:39Z
+Private Commit  : eb110c470762d65488b04e9a9404e9c157fe9898
+Core Snapshot   : 89 tracked files | 6,442,659 bytes
+Root SHA-256    : 20c29023b5925bbbe0ce14f593e938927a55c9182705e4e94efc153af67803d5
+
+================================================================================
+SUBSYSTEM CATEGORY DIGESTS (SHA-256 — ZERO SOURCE EXPOSURE)
+================================================================================
+.py          |    43 files | 950103e31a847ddf551a1434d357b54ef25958b25898a5b9b9add7d14d5780cf
+.md          |    18 files | ce97d18b2d973fc9706e45be37df51f7bacb91333488608179b522173c6e8752
+.png         |    18 files | 55c5775d93fb5563f073420ceffbe0d22e029eb121d9b872c6d782596d3ae374
+.json        |     8 files | abb9a517af3331dd5949501867672bdad5539f15e9995c8b793f8358f623866b
+(no-ext)     |     2 files | 36c70e6f9f9f0f272cbc2f08210f8cae0a88ebd058edf83e46f1ceabcc57933b
+
+Verification: SK Mainuddin retains the matching private repository snapshot and can
+cryptographically prove authorship and prior-art timestamp against the Root SHA-256 above.

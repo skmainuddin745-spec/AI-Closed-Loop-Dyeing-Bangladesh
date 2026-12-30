@@ -1,0 +1,47 @@
+Copyright (c) 2026 SK Mainuddin (https://github.com/skmainuddin745-spec)
+All rights reserved.
+
+================================================================================
+PROPRIETARY SHOWCASE & ANTI-AI / TDM RIGHTS RESERVATION LICENSE
+Repository: AI-Closed-Loop-Dyeing-Bangladesh (Public Showcase — Private Core Architecture)
+================================================================================
+
+1. OWNERSHIP & COPYRIGHT
+All architecture specifications, visual showcases, screenshots, audit reports,
+benchmarks, documentation, and the corresponding private core implementation of
+AI-Closed-Loop-Dyeing-Bangladesh (collectively, the "Work") are the exclusive intellectual property
+of SK Mainuddin.
+
+2. PUBLIC SHOWCASE SCOPE
+This public repository intentionally contains showcase documentation, verified
+visual evidence, and architectural summaries ONLY. The complete runnable source
+code and proprietary implementation reside strictly in a private repository.
+
+3. PROHIBITED USES (WITHOUT PRIOR WRITTEN PERMISSION)
+Without explicit prior written authorization from SK Mainuddin, you may NOT:
+  (a) Copy, reproduce, reverse-engineer, redistribute, republish, or create
+      derivative works from any portion of the Work, its visual assets, or its
+      system designs;
+  (b) Use any portion of the Work for commercial products, monetization, or
+      competitive re-implementation;
+  (c) Remove or alter copyright notices, authorship metadata, or cryptographic
+      provenance seals (NOTICE).
+
+4. EXPRESS AI / ML / CODING-AGENT & TEXT AND DATA MINING (TDM) OPT-OUT
+SK Mainuddin expressly reserves all rights with respect to Text and Data Mining
+(TDM) under Article 4(3) of Directive (EU) 2019/790 (EU DSM Directive) and all
+equivalent international copyright laws.
+
+Automated crawlers, web scrapers, LLM/foundation-model training pipelines, RAG
+indexers, and AI coding agents are strictly prohibited from ingesting, indexing,
+training on, distilling, or synthesizing derivative implementations from this
+repository without prior written consent.
+
+5. THIRD-PARTY REFERENCES
+Any third-party frameworks, datasets, or trademarks referenced in documentation remain the property of their respective owners.
+
+6. PRIVATE SOURCE REVIEW & LICENSING INQUIRIES
+Verified PhD admissions committees, academic collaborators, and prospective
+employers may request private code inspection access via:
+  SK Mainuddin — sk.mainuddin745@gmail.com
+  https://github.com/skmainuddin745-spec/AI-Closed-Loop-Dyeing-Bangladesh

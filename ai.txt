@@ -1,0 +1,10 @@
+# Standardized AI / ML Training & Automated Scraping Opt-Out Policy
+# Owner: SK Mainuddin (https://github.com/skmainuddin745-spec)
+# Express TDM Rights Reservation under EU DSM Directive (EU) 2019/790 Art. 4(3)
+
+User-Agent: *
+Disallow: /
+
+# Notice: This public repository is a Showcase / Architecture Portfolio ONLY.
+# Complete proprietary source code is hosted in a private repository and is NOT
+# present in this repository or its Git history.
