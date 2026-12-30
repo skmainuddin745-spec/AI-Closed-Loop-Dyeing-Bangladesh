@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Master™ v12.8 — AI Closed-Loop Dyeing (Interactive Preview)</title>
+<meta name="robots" content="noindex, nofollow, noai, noimageai">
+<meta name="tdm-reservation" content="1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23070c12'/%3E%3Ccircle cx='16' cy='16' r='10' fill='none' stroke='%2314b8a6' stroke-width='2.6'/%3E%3Ccircle cx='16' cy='16' r='4' fill='%23f59e0b'/%3E%3C/svg%3E">
+<script>(function(){var h=(location.hostname||'').toLowerCase(),p=location.protocol,f=false;try{f=window.top!==window.self}catch(e){f=true}if(p!=='https:'||h!=='skmainuddin745-spec.github.io'||f){try{window.stop()}catch(e){}document.addEventListener('DOMContentLoaded',function(){document.body.innerHTML='<div style="margin:0;background:#070c12;color:#e2e8f0;font-family:system-ui,sans-serif;display:grid;place-items:center;min-height:100vh;padding:24px;text-align:center"><div style="max-width:520px;border:1px solid #334155;border-radius:14px;padding:28px;background:#0f1722"><h2 style="margin:0 0 10px;color:#14b8a6">Master™ v12.8 — Authorized Hosted Preview Only</h2><p style="margin:0 0 16px;color:#94a3b8;line-height:1.55">This interactive preview workbench is domain-locked to <code>https://skmainuddin745-spec.github.io/AI-Closed-Loop-Dyeing-Bangladesh/</code>.</p><a href="https://skmainuddin745-spec.github.io/AI-Closed-Loop-Dyeing-Bangladesh/" style="display:inline-block;padding:10px 18px;border-radius:8px;background:#14b8a6;color:#051014;font-weight:700;text-decoration:none">Open Official Preview</a></div></div>'});throw new Error('Domain locked');}})();</script>
+<style>
+:root{--bg:#070c12;--panel:#0d1520;--card:#121d2c;--line:#1f2e42;--teal:#14b8a6;--amber:#f59e0b;--sky:#38bdf8;--rose:#f43f5e;--ink:#e2e8f0;--dim:#94a3b8;--faint:#64748b;--mono:'JetBrains Mono',Consolas,monospace}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:13px/1.55 system-ui,-apple-system,'Noto Sans Bengali',Segoe UI,sans-serif;min-height:100vh;display:flex;flex-direction:column}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 18px;background:#0a111a;border-bottom:1px solid var(--line);flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;letter-spacing:.02em}
+.brand b{color:var(--teal);font-family:var(--mono)}
+.pill{display:inline-flex;align-items:center;gap:6px;padding:4px 10px;border-radius:999px;border:1px solid rgba(20,184,166,.45);background:rgba(20,184,166,.12);color:var(--teal);font:700 11px var(--mono)}
+.hdr-right{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.lang-toggle{display:inline-flex;border:1px solid var(--line);border-radius:8px;overflow:hidden;background:var(--card)}
+.lang-toggle button{border:0;background:transparent;color:var(--dim);padding:5px 11px;font:700 11.5px system-ui,sans-serif;cursor:pointer}
+.lang-toggle button.on{background:var(--teal);color:#041216}
+.btn{display:inline-flex;align-items:center;gap:6px;padding:6px 12px;border-radius:8px;font:600 12px system-ui,sans-serif;text-decoration:none;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.btn:hover{border-color:var(--teal);color:var(--teal)}
+.btn-teal{background:var(--teal);color:#041216;border-color:var(--teal);font-weight:700}
+.btn-teal:hover{background:#2dd4bf;color:#041216}
+.shell{display:grid;grid-template-columns:275px 1fr;flex:1;min-height:0}
+@media(max-width:920px){.shell{grid-template-columns:1fr}}
+nav{background:var(--panel);border-right:1px solid var(--line);padding:12px 10px;overflow-y:auto}
+.sec{font:700 10px var(--mono);letter-spacing:.09em;color:var(--faint);text-transform:uppercase;padding:10px 8px 6px}
+.nav-item{width:100%;text-align:left;display:flex;align-items:center;justify-content:space-between;gap:8px;padding:8px 10px;margin-bottom:4px;border-radius:8px;border:1px solid transparent;background:transparent;color:var(--ink);cursor:pointer;font:500 12px system-ui,'Noto Sans Bengali',sans-serif}
+.nav-item:hover{background:rgba(255,255,255,.04);border-color:var(--line)}
+.nav-item.active{background:rgba(20,184,166,.14);border-color:rgba(20,184,166,.45);color:var(--teal);font-weight:600}
+.nav-item.locked{color:var(--dim)}
+.vnum{font:700 10px var(--mono);padding:2px 5px;border-radius:4px;background:rgba(255,255,255,.06);color:var(--sky)}
+.nav-item.locked .vnum{color:var(--faint)}
+main{padding:18px 22px;overflow-y:auto}
+.banner{display:flex;align-items:flex-start;justify-content:space-between;gap:14px;padding:11px 14px;border-radius:10px;border:1px solid rgba(20,184,166,.32);background:rgba(20,184,166,.08);margin-bottom:16px;font-size:12px;color:#cbd5e1;flex-wrap:wrap}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:16px}
+@media(max-width:850px){.kpis{grid-template-columns:repeat(2,1fr)}}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+.kpi .lab{font:600 10.5px var(--mono);color:var(--faint);text-transform:uppercase}
+.kpi .val{font:700 22px var(--mono);color:var(--ink);margin-top:4px}
+.kpi .sub{font-size:11.5px;color:var(--teal);margin-top:2px}
+.grid2{display:grid;grid-template-columns:1fr 1.15fr;gap:16px}
+@media(max-width:1000px){.grid2{grid-template-columns:1fr}}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px}
+.card h2{margin:0 0 4px;font-size:14.5px;color:var(--teal)}
+.card .muted{margin:0 0 14px;font-size:12px;color:var(--dim)}
+.ctrl{margin-bottom:13px}
+.ctrl label{display:flex;justify-content:space-between;font-weight:600;font-size:12px;margin-bottom:4px;color:#cbd5e1}
+.ctrl label b{color:var(--amber);font-family:var(--mono)}
+input[type=range],select{width:100%;accent-color:var(--teal);cursor:pointer}
+select{background:var(--card);color:var(--ink);border:1px solid var(--line);border-radius:7px;padding:7px 9px;font-size:12px}
+.trust-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+@media(max-width:760px){.trust-grid{grid-template-columns:1fr}}
+.tcard{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px}
+.tcard h3{margin:0 0 6px;font-size:13px;color:var(--sky)}
+.tcard p{margin:0;font-size:12px;color:var(--dim);line-height:1.55}
+.lock-box{max-width:700px;margin:26px auto;padding:28px;border-radius:14px;border:1px solid rgba(20,184,166,.4);background:linear-gradient(180deg,#101c2a,#09111a)}
+.lock-box h2{margin:0 0 8px;color:var(--teal);font-size:17px}
+.lock-box p{color:#cbd5e1;line-height:1.6;margin:0 0 14px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.chip{font:600 11px var(--mono);padding:3px 9px;border-radius:6px;background:rgba(255,255,255,.05);border:1px solid var(--line);color:var(--amber)}
+footer{padding:9px 18px;border-top:1px solid var(--line);background:#0a111a;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;font:11px var(--mono);color:var(--faint)}
+footer a{color:var(--teal);text-decoration:none}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand"><b>MASTER™ v12.8</b> <span id="hdrTitle">AI Closed-Loop Dyeing Platform</span></div>
+  <div class="pill" id="hdrPill">✨ INTERACTIVE PREVIEW · 3 / 29 VIEWS ACTIVE</div>
+  <div class="hdr-right">
+    <div class="lang-toggle" role="group" aria-label="Language toggle">
+      <button id="btnEn" class="on" type="button">EN</button>
+      <button id="btnBn" type="button">বাংলা</button>
+    </div>
+    <a class="btn" href="https://github.com/skmainuddin745-spec/AI-Closed-Loop-Dyeing-Bangladesh" target="_blank" rel="noopener" id="hdrGallery">Showcase</a>
+    <a class="btn btn-teal" href="https://github.com/skmainuddin745-spec/AI-Closed-Loop-Dyeing-Bangladesh/blob/main/ACCESS_REQUEST.md" target="_blank" rel="noopener" id="hdrAccess">Full Access ↗</a>
+  </div>
+</header>
+
+<div class="shell">
+  <nav id="nav"></nav>
+  <main id="stage"></main>
+</div>
+
+<footer>
+  <span id="ftrCopy">© 2026 SK Mainuddin · All Rights Reserved · Public Benchmark Preview Only (Zero SCADA DB / Zero Trained Weights)</span>
+  <a href="https://github.com/skmainuddin745-spec/AI-Closed-Loop-Dyeing-Bangladesh/blob/main/ACCESS_REQUEST.md" target="_blank" rel="noopener">ACCESS_REQUEST.md ↗</a>
+</footer>
+
+<script>
+(function(){
+'use strict';
+const ACCESS = 'https://github.com/skmainuddin745-spec/AI-Closed-Loop-Dyeing-Bangladesh/blob/main/ACCESS_REQUEST.md';
+const REPO = 'https://github.com/skmainuddin745-spec/AI-Closed-Loop-Dyeing-Bangladesh';
+
+const T = {
+  en: {
+    hdrTitle: 'AI Closed-Loop Dyeing Platform (Bangladesh RMG)',
+    hdrPill: '✨ INTERACTIVE PREVIEW · 3 / 29 VIEWS ACTIVE',
+    hdrGallery: 'Showcase', hdrAccess: 'Request Full Access ↗',
+    secActive: 'Active Preview Views (3)',
+    secLocked: 'Locked Private Core Groups (26 Views)',
+    v01: 'Executive Audit KPIs', v14: '2026 Tariff Impact Simulator', v27: 'Trust Centre & Provenance',
+    gScada: '🔒 SCADA & Vessel Telemetry (V02–V07)',
+    gRecipe: '🔒 Recipe v3 AI Prediction Engine (V08–V13)',
+    gSpec: '🔒 Spectrophotometer & ΔE Lab (V15–V19)',
+    gPlc: '🔒 Closed-Loop PLC & ETP Control (V20–V26)',
+    gManual: '🔒 Operator SOPs & Manual (V28–V29)',
+    banner: 'Interactive Public Preview: Demonstrates bilingual EN/বাংলা architecture, published audit metrics, and an illustrative public-benchmark 2026 RMG tariff calculator. The 6.5 MB factory SCADA database, 4.4 MB trained Recipe v3 weights, and 2.06 MB engineering manual are physically omitted.',
+    kFtr: 'First-Time-Right (FTR)', kWater: 'Specific Water Cut', kSteam: 'Steam & Gas Saving', kDe: 'Blind-Holdout ΔE2000',
+    flowTitle: 'Closed-Loop Industrial Architecture (Schematic)',
+    flowSub: 'Real-time spectrophotometer feedback coupled with conformal uncertainty bounds and PLC ramp governance.',
+    simTitle: '2026 Bangladesh RMG Dye-House Economics Simulator',
+    simSub: 'Uses public industry benchmark rates (no proprietary mill telemetry). Adjust parameters to estimate FTR impact.',
+    lProd: 'Daily Dyed Fabric Output', lBase: 'Baseline FTR Rate', lLift: 'Closed-Loop AI FTR Lift', lLr: 'Vessel Liquor Ratio (1:X)', lTariff: 'Gas & Utility Tariff Regime',
+    t24: '2024 Industrial Gas Baseline ($0.31/m³)', t26: '2026 Revised Tariff +22% ($0.38/m³)', tCbam: '2026 Tariff + EU CBAM Carbon Stress',
+    rRedye: 'Re-Dye Batches Avoided / yr', rWater: 'Process Water Saved / yr', rSav: 'Est. Annual Cost Saving', rPay: 'Indicative ROI Payback',
+    chartTitle: 'Illustrative Annual Resource Footprint (Baseline vs Closed-Loop AI)',
+    trustTitle: 'View 27 · Trust Centre & Cryptographic Audit Governance',
+    trustSub: 'Independent anti-leakage verification, conformal risk bounds, and Private Core SHA-256 integrity sealing.',
+    lockNotice: 'This operational module group is physically excluded from the public preview deployment to protect mill SCADA records, trained Recipe v3 model weights, and closed-loop PLC control code.',
+    reqBtn: 'Request Verified Academic / Industry Access ↗',
+    galBtn: 'View All 18 Verified Showcase Screenshots ↗'
+  },
+  bn: {
+    hdrTitle: 'এআই ক্লোজড-লুপ ডাইং প্ল্যাটফর্ম (বাংলাদেশ আরএমজি)',
+    hdrPill: '✨ ইন্টারেক্টিভ প্রিভিউ · ৩ / ২৯টি ভিউ সক্রিয়',
+    hdrGallery: 'শোকেস', hdrAccess: 'পূর্ণ অ্যাক্সেস অনুরোধ ↗',
+    secActive: 'সক্রিয় প্রিভিউ ভিউ (৩টি)',
+    secLocked: 'লক করা প্রাইভেট কোর মডিউল (২৬টি ভিউ)',
+    v01: 'এক্সিকিউটিভ অডিট কেপিআই', v14: '২০২৬ ট্যারিফ প্রভাব সিমুলেটর', v27: 'ট্রাস্ট সেন্টার ও যাচাইকরণ',
+    gScada: '🔒 স্কাডা ও ভ্যাসেল টেলিমেট্রি (V02–V07)',
+    gRecipe: '🔒 রেসিপি v3 এআই পূর্বাভাস ইঞ্জিন (V08–V13)',
+    gSpec: '🔒 স্পেকট্রোফটোমিটার ও ΔE ল্যাব (V15–V19)',
+    gPlc: '🔒 ক্লোজড-লুপ পিএলসি ও ইটিপি (V20–V26)',
+    gManual: '🔒 অপারেটর এসওপি ও ম্যানুয়াল (V28–V29)',
+    banner: 'ইন্টারেক্টিভ পাবলিক প্রিভিউ: দ্বিভাষিক (EN/বাংলা) ইন্টারফেস, প্রকাশিত অডিট সূচক এবং ২০২৬ আরএমজি ট্যারিফ ক্যালকুলেটর প্রদর্শন করে। ৬.৫ এমবি ফ্যাক্টরি স্কাডা ডাটাবেস, ৪.৪ এমবি ট্রেইনড রেসিপি v3 ওয়েটস এবং ২.০৬ এমবি ম্যানুয়াল সম্পূর্ণভাবে অপসারিত।',
+    kFtr: 'ফার্স্ট-টাইম-রাইট (FTR)', kWater: 'পানি সাশ্রয়', kSteam: 'স্টিম ও গ্যাস সাশ্রয়', kDe: 'ব্লাইন্ড-হোল্ডআউট ΔE2000',
+    flowTitle: 'ক্লোজড-লুপ ইন্ডাস্ট্রিয়াল আর্কিটেকচার (স্কিম্যাটিক)',
+    flowSub: 'স্পেকট্রোফটোমিটার ফিডব্যাক, কনফর্মাল অনিশ্চয়তা সীমা এবং পিএলসি র‍্যাম্প কন্ট্রোল।',
+    simTitle: '২০২৬ বাংলাদেশ আরএমজি ডাই-হাউস অর্থনৈতিক সিমুলেটর',
+    simSub: 'সাধারণ ইন্ডাস্ট্রি বেঞ্চমার্ক ব্যবহার করে আনুমানিক সাশ্রয় হিসাব করুন (কোনো ব্যক্তিগত কারখানার ডাটা নয়)।',
+    lProd: 'দৈনিক ডাইং উৎপাদন (টন)', lBase: 'বর্তমান FTR হার', lLift: 'এআই ক্লোজড-লুপ FTR বৃদ্ধি', lLr: 'লিকার রেশিও (1:X)', lTariff: 'গ্যাস ও ইউটিলিটি ট্যারিফ',
+    t24: '২০২৪ ইন্ডাস্ট্রিয়াল গ্যাস বেসলাইন', t26: '২০২৬ সংশোধিত ট্যারিফ (+২২%)', tCbam: '২০২৬ ট্যারিফ + EU CBAM কার্বন চাপ',
+    rRedye: 'বার্ষিক রি-ডাই ব্যাচ সাশ্রয়', rWater: 'বার্ষিক পানি সাশ্রয়', rSav: 'আনুমানিক বার্ষিক সাশ্রয়', rPay: 'সম্ভাব্য পেব্যাক সময়',
+    chartTitle: 'বার্ষিক রিসোর্স তুলনা (বেসলাইন বনাম ক্লোজড-লুপ এআই)',
+    trustTitle: 'ভিউ ২৭ · ট্রাস্ট সেন্টার ও ক্রিপ্টোগ্রাফিক অডিট গভর্ন্যান্স',
+    trustSub: 'ডাটা-লিকেজ মুক্ত ভ্যালিডেশন, কনফর্মাল রিস্ক বাউন্ড এবং SHA-256 প্রাইভেট কোর সিল।',
+    lockNotice: 'কারখানার স্কাডা রেকর্ড, ট্রেইনড রেসিপি v3 মডেল ওয়েটস এবং ক্লোজড-লুপ পিএলসি কন্ট্রোল কোড সুরক্ষিত রাখতে এই মডিউলগুলো পাবলিক প্রিভিউ থেকে অপসারণ করা হয়েছে।',
+    reqBtn: 'একাডেমিক / ইন্ডাস্ট্রি অ্যাক্সেস অনুরোধ করুন ↗',
+    galBtn: 'সব ১৮টি ভেরিফাইড স্ক্রিনশট দেখুন ↗'
+  }
+};
+
+const LOCK_GROUPS = {
+  scada: { en:'SCADA & Multi-Vessel Telemetry (Views 02–07)', bn:'স্কাডা ও ভ্যাসেল টেলিমেট্রি (ভিউ ০২–০৭)', tags:['6.5 MB Factory SCADA DB Stripped','Live Steam/pH/Conductivity Traces','Multi-Batch Vessel Queue','Private Core Only'] },
+  recipe: { en:'Recipe v3 Neural/GBDT Engine (Views 08–13)', bn:'রেসিপি v3 এআই পূর্বাভাস ইঞ্জিন (ভিউ ০৮–১৩)', tags:['4.4 MB Trained Model Weights Stripped','Reactive Dye Concentration Optimizer','Conformal 90% Prediction Intervals','Private Core Only'] },
+  spec: { en:'Spectrophotometer & ΔE2000 Shade Lab (Views 15–19)', bn:'স্পেকট্রোফটোমিটার ও ΔE2000 ল্যাব (ভিউ ১৫–১৯)', tags:['400–700nm Reflectance Curves','CIELAB & CMC(2:1) Tolerance','Metamerism & Lot-to-Lot Drift','Private Core Only'] },
+  plc: { en:'Closed-Loop PLC Ramp & ETP Control (Views 20–26)', bn:'ক্লোজড-লুপ পিএলসি ও ইটিপি কন্ট্রোল (ভিউ ২০–২৬)', tags:['OPC-UA / Modbus PLC Setpoints','Salt & Soda Ash Dosing Loops','ETP COD/BOD Load Forecaster','Private Core Only'] },
+  manual: { en:'Bilingual Operator SOPs & Full Manual (Views 28–29)', bn:'অপারেটর এসওপি ও পূর্ণ ম্যানুয়াল (ভিউ ২৮–২৯)', tags:['2.06 MB manual.html Physically Removed','Full Mathematical Proofs','Deployment Runbooks','Private Core Only'] }
+};
+
+const S = { lang:'en', view:'v01', prod:16, baseFtr:72, lift:13, lr:7.0, tariff:'t26' };
+
+function renderNav(){
+  const L = T[S.lang];
+  document.getElementById('hdrTitle').textContent = L.hdrTitle;
+  document.getElementById('hdrPill').textContent = L.hdrPill;
+  document.getElementById('hdrGallery').textContent = L.hdrGallery;
+  document.getElementById('hdrAccess').textContent = L.hdrAccess;
+  document.getElementById('btnEn').classList.toggle('on', S.lang==='en');
+  document.getElementById('btnBn').classList.toggle('on', S.lang==='bn');
+
+  const items = [
+    { sec: L.secActive },
+    { id:'v01', label:L.v01, num:'V01' },
+    { id:'v14', label:L.v14, num:'V14' },
+    { id:'v27', label:L.v27, num:'V27' },
+    { sec: L.secLocked },
+    { id:'lock:scada', label:L.gScada, num:'6V', locked:true },
+    { id:'lock:recipe', label:L.gRecipe, num:'6V', locked:true },
+    { id:'lock:spec', label:L.gSpec, num:'5V', locked:true },
+    { id:'lock:plc', label:L.gPlc, num:'7V', locked:true },
+    { id:'lock:manual', label:L.gManual, num:'2V', locked:true }
+  ];
+  document.getElementById('nav').innerHTML = items.map(it => {
+    if (it.sec) return `<div class="sec">${it.sec}</div>`;
+    return `<button class="nav-item ${it.locked?'locked':''} ${S.view===it.id?'active':''}" data-id="${it.id}"><span>${it.label}</span><span class="vnum">${it.num}</span></button>`;
+  }).join('');
+  document.querySelectorAll('#nav .nav-item').forEach(b => b.addEventListener('click', () => {
+    S.view = b.dataset.id; renderNav(); renderStage();
+  }));
+}
+
+function renderV01(){
+  const L = T[S.lang];
+  document.getElementById('stage').innerHTML = `
+    <div class="banner"><div>${L.banner}</div><a class="btn" href="${ACCESS}" target="_blank" rel="noopener">Private Core ↗</a></div>
+    <div class="kpis">
+      <div class="kpi"><div class="lab">${L.kFtr}</div><div class="val">86.1%</div><div class="sub">+13.7 pp vs 72.4% baseline</div></div>
+      <div class="kpi"><div class="lab">${L.kWater}</div><div class="val">-28.4%</div><div class="sub">L / kg dyed cotton knit</div></div>
+      <div class="kpi"><div class="lab">${L.kSteam}</div><div class="val">-19.2%</div><div class="sub">Closed-loop thermal ramp</div></div>
+      <div class="kpi"><div class="lab">${L.kDe}</div><div class="val">0.42</div><div class="sub">ISO 105 tolerance ≤ 1.00</div></div>
+    </div>
+    <div class="card">
+      <h2>${L.flowTitle}</h2>
+      <p class="muted">${L.flowSub}</p>
+      <svg viewBox="0 0 860 190" style="width:100%;height:auto;background:#080e17;border:1px solid var(--line);border-radius:10px">
+        <defs><marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#14b8a6"/></marker></defs>
+        <g font-family="system-ui,sans-serif" text-anchor="middle">
+          <rect x="20" y="42" width="150" height="72" rx="10" fill="#101b29" stroke="#38bdf8"/><text x="95" y="72" fill="#38bdf8" font-size="12" font-weight="700">1. Spectrophotometer</text><text x="95" y="92" fill="#94a3b8" font-size="10.5">CIELAB L*a*b* · 400-700nm</text>
+          <line x1="170" y1="78" x2="218" y2="78" stroke="#14b8a6" stroke-width="2" marker-end="url(#arr)"/>
+          <rect x="224" y="42" width="175" height="72" rx="10" fill="#101b29" stroke="#14b8a6"/><text x="311" y="72" fill="#14b8a6" font-size="12" font-weight="700">2. Closed-Loop AI Core 🔒</text><text x="311" y="92" fill="#94a3b8" font-size="10.5">Recipe v3 + Conformal Bounds</text>
+          <line x1="399" y1="78" x2="447" y2="78" stroke="#14b8a6" stroke-width="2" marker-end="url(#arr)"/>
+          <rect x="453" y="42" width="170" height="72" rx="10" fill="#101b29" stroke="#f59e0b"/><text x="538" y="72" fill="#f59e0b" font-size="12" font-weight="700">3. PLC / SCADA Control 🔒</text><text x="538" y="92" fill="#94a3b8" font-size="10.5">Temp Ramp · Dosing · pH</text>
+          <line x1="623" y1="78" x2="671" y2="78" stroke="#14b8a6" stroke-width="2" marker-end="url(#arr)"/>
+          <rect x="677" y="42" width="160" height="72" rx="10" fill="#101b29" stroke="#10b981"/><text x="757" y="72" fill="#10b981" font-size="12" font-weight="700">4. Verified Lot &amp; ETP</text><text x="757" y="92" fill="#94a3b8" font-size="10.5">ΔE2000 ≤ 0.42 · -28% H₂O</text>
+          <path d="M757 114 L757 156 L95 156 L95 120" fill="none" stroke="#38bdf8" stroke-width="1.8" stroke-dasharray="6 4" marker-end="url(#arr)"/>
+          <text x="426" y="148" fill="#38bdf8" font-size="11" font-family="monospace">CONTINUOUS SHADE &amp; ETP TELEMETRY FEEDBACK LOOP</text>
+        </g>
+      </svg>
+    </div>`;
+}
+
+function renderV14(){
+  const L = T[S.lang];
+  const mult = S.tariff==='t24' ? 1.0 : S.tariff==='t26' ? 1.22 : 1.38;
+  const days = 300;
+  const annualTonnes = S.prod * days;
+  const batchTonnes = 0.6;
+  const batchesYr = annualTonnes / batchTonnes;
+  const redyeBase = batchesYr * (1 - S.baseFtr/100);
+  const redyeNew  = batchesYr * Math.max(0.04, 1 - (S.baseFtr + S.lift)/100);
+  const avoided = Math.round(redyeBase - redyeNew);
+  const waterBaseM3 = Math.round(annualTonnes * (S.lr * 6.5) * (1 + (1 - S.baseFtr/100)*0.7));
+  const waterNewM3  = Math.round(annualTonnes * (S.lr * 5.2) * (1 + Math.max(0.04, 1 - (S.baseFtr + S.lift)/100)*0.7));
+  const waterSaved = Math.max(0, waterBaseM3 - waterNewM3);
+  const usdSaved = Math.round((avoided * 195 + waterSaved * 0.42) * mult);
+  const capex = 115000;
+  const paybackMo = Math.max(2.1, (capex / Math.max(1, usdSaved)) * 12);
+
+  const wPct = Math.round((waterNewM3 / Math.max(1, waterBaseM3)) * 100);
+  const rPct = Math.round((redyeNew / Math.max(1, redyeBase)) * 100);
+
+  document.getElementById('stage').innerHTML = `
+    <div class="banner"><div>${L.banner}</div><a class="btn" href="${ACCESS}" target="_blank" rel="noopener">Private Core ↗</a></div>
+    <div class="kpis">
+      <div class="kpi"><div class="lab">${L.rRedye}</div><div class="val">${avoided.toLocaleString()}</div><div class="sub">FTR ${S.baseFtr}% → ${Math.min(96,S.baseFtr+S.lift)}%</div></div>
+      <div class="kpi"><div class="lab">${L.rWater}</div><div class="val">${waterSaved.toLocaleString()} m³</div><div class="sub">-${100-wPct}% total wet load</div></div>
+      <div class="kpi"><div class="lab">${L.rSav}</div><div class="val" style="color:var(--amber)">$${usdSaved.toLocaleString()}</div><div class="sub">${(mult*100).toFixed(0)}% energy index</div></div>
+      <div class="kpi"><div class="lab">${L.rPay}</div><div class="val">${paybackMo.toFixed(1)} mo</div><div class="sub">Illustrative CAPEX $115k</div></div>
+    </div>
+    <div class="grid2">
+      <div class="card">
+        <h2>${L.simTitle}</h2>
+        <p class="muted">${L.simSub}</p>
+        <div class="ctrl"><label><span>${L.lProd}</span><b>${S.prod} t/day</b></label><input id="sProd" type="range" min="5" max="40" step="1" value="${S.prod}"></div>
+        <div class="ctrl"><label><span>${L.lBase}</span><b>${S.baseFtr}%</b></label><input id="sBase" type="range" min="65" max="82" step="1" value="${S.baseFtr}"></div>
+        <div class="ctrl"><label><span>${L.lLift}</span><b>+${S.lift} pp</b></label><input id="sLift" type="range" min="4" max="16" step="1" value="${S.lift}"></div>
+        <div class="ctrl"><label><span>${L.lLr}</span><b>1 : ${S.lr.toFixed(1)}</b></label><input id="sLr" type="range" min="5.0" max="10.0" step="0.5" value="${S.lr}"></div>
+        <div class="ctrl"><label><span>${L.lTariff}</span></label>
+          <select id="sTariff">
+            <option value="t24" ${S.tariff==='t24'?'selected':''}>${L.t24}</option>
+            <option value="t26" ${S.tariff==='t26'?'selected':''}>${L.t26}</option>
+            <option value="tCbam" ${S.tariff==='tCbam'?'selected':''}>${L.tCbam}</option>
+          </select>
+        </div>
+      </div>
+      <div class="card">
+        <h2>${L.chartTitle}</h2>
+        <p class="muted">Relative index (100% = Baseline Mill Operation)</p>
+        <svg viewBox="0 0 460 220" style="width:100%;height:auto;background:#080e17;border:1px solid var(--line);border-radius:10px">
+          <text x="20" y="34" fill="#94a3b8" font-size="11.5" font-family="monospace">PROCESS WATER LOAD</text>
+          <rect x="20" y="44" width="380" height="22" rx="5" fill="#334155"/><text x="408" y="60" fill="#94a3b8" font-size="11" font-family="monospace">100%</text>
+          <rect x="20" y="72" width="${Math.round(3.8*wPct)}" height="22" rx="5" fill="#14b8a6"/><text x="${Math.round(3.8*wPct)+28}" y="88" fill="#14b8a6" font-size="11" font-weight="700" font-family="monospace">${wPct}% (AI)</text>
+
+          <text x="20" y="130" fill="#94a3b8" font-size="11.5" font-family="monospace">RE-DYE CORRECTION BATCHES</text>
+          <rect x="20" y="140" width="380" height="22" rx="5" fill="#334155"/><text x="408" y="156" fill="#94a3b8" font-size="11" font-family="monospace">100%</text>
+          <rect x="20" y="168" width="${Math.round(3.8*rPct)}" height="22" rx="5" fill="#f59e0b"/><text x="${Math.round(3.8*rPct)+28}" y="184" fill="#f59e0b" font-size="11" font-weight="700" font-family="monospace">${rPct}% (AI)</text>
+        </svg>
+      </div>
+    </div>`;
+
+  document.getElementById('sProd').addEventListener('input', e => { S.prod = +e.target.value; renderV14(); });
+  document.getElementById('sBase').addEventListener('input', e => { S.baseFtr = +e.target.value; renderV14(); });
+  document.getElementById('sLift').addEventListener('input', e => { S.lift = +e.target.value; renderV14(); });
+  document.getElementById('sLr').addEventListener('input', e => { S.lr = +e.target.value; renderV14(); });
+  document.getElementById('sTariff').addEventListener('change', e => { S.tariff = e.target.value; renderV14(); });
+}
+
+function renderV27(){
+  const L = T[S.lang];
+  document.getElementById('stage').innerHTML = `
+    <div class="card">
+      <h2>${L.trustTitle}</h2>
+      <p class="muted">${L.trustSub}</p>
+      <div class="trust-grid">
+        <div class="tcard"><h3>Zero Data-Leakage Split Protocol</h3><p>Strict lot-grouped &amp; temporal holdout prevents dye-lot memorization across train/validation/blind-test splits; audited in published v12.8 provenance logs.</p></div>
+        <div class="tcard"><h3>Conformal Prediction Uncertainty</h3><p>Every shade &amp; dosing recommendation outputs calibrated 90% coverage intervals; batches exceeding tolerance automatically flag lab-dip confirmation.</p></div>
+        <div class="tcard"><h3>ISO 105 / AATCC Shade Compliance</h3><p>Evaluated strictly under D65/10° illuminant CIEDE2000 (ΔE2000) and CMC(2:1) tolerances with metamerism checks across daylight, TL84, and incandescent sources.</p></div>
+        <div class="tcard"><h3>Cryptographic Private Core Seal</h3><p>Raw factory SCADA database (6.5 MB), trained Recipe v3 weights (4.4 MB), and full PLC code remain sealed inside the SHA-256 verified Private Core.</p></div>
+      </div>
+    </div>`;
+}
+
+function renderLocked(gk){
+  const L = T[S.lang], g = LOCK_GROUPS[gk];
+  document.getElementById('stage').innerHTML = `
+    <div class="lock-box">
+      <h2>🔒 ${S.lang==='bn'?g.bn:g.en}</h2>
+      <p>${L.lockNotice}</p>
+      <div class="chips">${g.tags.map(x => `<span class="chip">${x}</span>`).join('')}</div>
+      <div style="display:flex;gap:10px;flex-wrap:wrap">
+        <a class="btn btn-teal" href="${ACCESS}" target="_blank" rel="noopener">${L.reqBtn}</a>
+        <a class="btn" href="${REPO}" target="_blank" rel="noopener">${L.galBtn}</a>
+      </div>
+    </div>`;
+}
+
+function renderStage(){
+  if (S.view==='v01') renderV01();
+  else if (S.view==='v14') renderV14();
+  else if (S.view==='v27') renderV27();
+  else if (S.view.startsWith('lock:')) renderLocked(S.view.slice(5));
+}
+
+document.getElementById('btnEn').addEventListener('click', () => { S.lang='en'; renderNav(); renderStage(); });
+document.getElementById('btnBn').addEventListener('click', () => { S.lang='bn'; renderNav(); renderStage(); });
+renderNav(); renderStage();
+})();
+</script>
+</body>
+</html>
