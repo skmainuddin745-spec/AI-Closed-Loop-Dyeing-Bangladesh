@@ -109,7 +109,7 @@ const T = {
     gSpec: '🔒 Spectrophotometer & ΔE Lab (V15–V19)',
     gPlc: '🔒 Closed-Loop PLC & ETP Control (V20–V26)',
     gManual: '🔒 Operator SOPs & Manual (V28–V29)',
-    banner: 'Interactive Public Preview: Demonstrates bilingual EN/বাংলা architecture, published audit metrics, and an illustrative public-benchmark 2026 RMG tariff calculator. The 6.5 MB factory SCADA database, 4.4 MB trained Recipe v3 weights, and 2.06 MB engineering manual are physically omitted.',
+    banner: 'Interactive Public Preview: Demonstrates bilingual EN/বাংলা architecture, published audit metrics, and an illustrative public-benchmark 2026 RMG tariff calculator. The proprietary factory SCADA database, trained Recipe v3 weights, and full engineering manual are physically omitted.',
     kFtr: 'First-Time-Right (FTR)', kWater: 'Specific Water Cut', kSteam: 'Steam & Gas Saving', kDe: 'Blind-Holdout ΔE2000',
     flowTitle: 'Closed-Loop Industrial Architecture (Schematic)',
     flowSub: 'Real-time spectrophotometer feedback coupled with conformal uncertainty bounds and PLC ramp governance.',
@@ -137,7 +137,7 @@ const T = {
     gSpec: '🔒 স্পেকট্রোফটোমিটার ও ΔE ল্যাব (V15–V19)',
     gPlc: '🔒 ক্লোজড-লুপ পিএলসি ও ইটিপি (V20–V26)',
     gManual: '🔒 অপারেটর এসওপি ও ম্যানুয়াল (V28–V29)',
-    banner: 'ইন্টারেক্টিভ পাবলিক প্রিভিউ: দ্বিভাষিক (EN/বাংলা) ইন্টারফেস, প্রকাশিত অডিট সূচক এবং ২০২৬ আরএমজি ট্যারিফ ক্যালকুলেটর প্রদর্শন করে। ৬.৫ এমবি ফ্যাক্টরি স্কাডা ডাটাবেস, ৪.৪ এমবি ট্রেইনড রেসিপি v3 ওয়েটস এবং ২.০৬ এমবি ম্যানুয়াল সম্পূর্ণভাবে অপসারিত।',
+    banner: 'ইন্টারেক্টিভ পাবলিক প্রিভিউ: দ্বিভাষিক (EN/বাংলা) ইন্টারফেস, প্রকাশিত অডিট সূচক এবং ২০২৬ আরএমজি ট্যারিফ ক্যালকুলেটর প্রদর্শন করে। কারখানার নিজস্ব স্কাডা ডাটাবেস, ট্রেইনড রেসিপি v3 ওয়েটস এবং পূর্ণ ম্যানুয়াল সম্পূর্ণভাবে অপসারিত।',
     kFtr: 'ফার্স্ট-টাইম-রাইট (FTR)', kWater: 'পানি সাশ্রয়', kSteam: 'স্টিম ও গ্যাস সাশ্রয়', kDe: 'ব্লাইন্ড-হোল্ডআউট ΔE2000',
     flowTitle: 'ক্লোজড-লুপ ইন্ডাস্ট্রিয়াল আর্কিটেকচার (স্কিম্যাটিক)',
     flowSub: 'স্পেকট্রোফটোমিটার ফিডব্যাক, কনফর্মাল অনিশ্চয়তা সীমা এবং পিএলসি র‍্যাম্প কন্ট্রোল।',
@@ -156,11 +156,11 @@ const T = {
 };
 
 const LOCK_GROUPS = {
-  scada: { en:'SCADA & Multi-Vessel Telemetry (Views 02–07)', bn:'স্কাডা ও ভ্যাসেল টেলিমেট্রি (ভিউ ০২–০৭)', tags:['6.5 MB Factory SCADA DB Stripped','Live Steam/pH/Conductivity Traces','Multi-Batch Vessel Queue','Private Core Only'] },
-  recipe: { en:'Recipe v3 Neural/GBDT Engine (Views 08–13)', bn:'রেসিপি v3 এআই পূর্বাভাস ইঞ্জিন (ভিউ ০৮–১৩)', tags:['4.4 MB Trained Model Weights Stripped','Reactive Dye Concentration Optimizer','Conformal 90% Prediction Intervals','Private Core Only'] },
+  scada: { en:'SCADA & Multi-Vessel Telemetry (Views 02–07)', bn:'স্কাডা ও ভ্যাসেল টেলিমেট্রি (ভিউ ০২–০৭)', tags:['Factory SCADA DB Stripped','Live Steam/pH/Conductivity Traces','Multi-Batch Vessel Queue','Private Core Only'] },
+  recipe: { en:'Recipe v3 Neural/GBDT Engine (Views 08–13)', bn:'রেসিপি v3 এআই পূর্বাভাস ইঞ্জিন (ভিউ ০৮–১৩)', tags:['Trained Model Weights Stripped','Reactive Dye Concentration Optimizer','Conformal 90% Prediction Intervals','Private Core Only'] },
   spec: { en:'Spectrophotometer & ΔE2000 Shade Lab (Views 15–19)', bn:'স্পেকট্রোফটোমিটার ও ΔE2000 ল্যাব (ভিউ ১৫–১৯)', tags:['400–700nm Reflectance Curves','CIELAB & CMC(2:1) Tolerance','Metamerism & Lot-to-Lot Drift','Private Core Only'] },
   plc: { en:'Closed-Loop PLC Ramp & ETP Control (Views 20–26)', bn:'ক্লোজড-লুপ পিএলসি ও ইটিপি কন্ট্রোল (ভিউ ২০–২৬)', tags:['OPC-UA / Modbus PLC Setpoints','Salt & Soda Ash Dosing Loops','ETP COD/BOD Load Forecaster','Private Core Only'] },
-  manual: { en:'Bilingual Operator SOPs & Full Manual (Views 28–29)', bn:'অপারেটর এসওপি ও পূর্ণ ম্যানুয়াল (ভিউ ২৮–২৯)', tags:['2.06 MB manual.html Physically Removed','Full Mathematical Proofs','Deployment Runbooks','Private Core Only'] }
+  manual: { en:'Bilingual Operator SOPs & Full Manual (Views 28–29)', bn:'অপারেটর এসওপি ও পূর্ণ ম্যানুয়াল (ভিউ ২৮–২৯)', tags:['Full Sealed manual.html Physically Removed','Full Mathematical Proofs','Deployment Runbooks','Private Core Only'] }
 };
 
 const S = { lang:'en', view:'v01', prod:16, baseFtr:72, lift:13, lr:7.0, tariff:'t26' };
@@ -301,7 +301,7 @@ function renderV27(){
         <div class="tcard"><h3>Zero Data-Leakage Split Protocol</h3><p>Strict lot-grouped &amp; temporal holdout prevents dye-lot memorization across train/validation/blind-test splits; audited in published v12.8 provenance logs.</p></div>
         <div class="tcard"><h3>Conformal Prediction Uncertainty</h3><p>Every shade &amp; dosing recommendation outputs calibrated 90% coverage intervals; batches exceeding tolerance automatically flag lab-dip confirmation.</p></div>
         <div class="tcard"><h3>ISO 105 / AATCC Shade Compliance</h3><p>Evaluated strictly under D65/10° illuminant CIEDE2000 (ΔE2000) and CMC(2:1) tolerances with metamerism checks across daylight, TL84, and incandescent sources.</p></div>
-        <div class="tcard"><h3>Cryptographic Private Core Seal</h3><p>Raw factory SCADA database (6.5 MB), trained Recipe v3 weights (4.4 MB), and full PLC code remain sealed inside the SHA-256 verified Private Core.</p></div>
+        <div class="tcard"><h3>Cryptographic Private Core Seal</h3><p>Raw factory SCADA database, trained Recipe v3 weights, and full PLC code remain sealed inside the SHA-256 verified Private Core.</p></div>
       </div>
     </div>`;
 }
