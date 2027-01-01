@@ -2,7 +2,7 @@
 ### From Proprietary SCADA Telemetry to Field-Deployed Industrial AI
 
 > **Document Class:** Comprehensive Methodology Specification & Audit Trail  
-> **Platform Version:** Master™ v11 — AI Closed-Loop Dyeing Intelligence  
+> **Platform Version:** Master™ v11 — Intelligent Dyeing Recipe & Protocol System  
 > **Associated Software Doc ID:** `SM-DASH-V11-SKM-2026`  
 > **Associated Manual Doc ID:** `SM-MAN-V11-SKM-2026`  
 > **Author & Lead Engineer:** SK. MAINUDDIN ([sk.mainuddin745@gmail.com](mailto:sk.mainuddin745@gmail.com))  
@@ -12,7 +12,7 @@
 
 ## 1. Zero-to-One Lifecycle Overview
 
-The **Master™ v11 Closed-Loop Dyeing Intelligence System** represents the transition from raw, unverified industrial controller telemetry to an auditable, field-hardened applied AI platform. 
+The **Master™ v11 Intelligent Dyeing Recipe & Protocol System** represents the transition from raw, unverified industrial controller telemetry to an auditable, field-hardened applied AI platform. 
 
 The end-to-end data engineering, statistical modelling, and application development followed an 8-stage zero-to-one engineering loop:
 
@@ -172,4 +172,4 @@ Both core deliverables are sealed with a hardened digital provenance layer:
   - `Master_v11_Zero_to_One_Master_Manual.html`: `fe8a808d1c11cc28fb29ffa339e3986578e20fc5ee92d1b7a41e9e5cffa18130`
 
 ---
-*© 2026 SK. MAINUDDIN. All Rights Reserved. Master™ Closed-Loop Dyeing Intelligence.*
+*© 2026 SK. MAINUDDIN. All Rights Reserved. Master™ Intelligent Dyeing Recipe & Protocol.*

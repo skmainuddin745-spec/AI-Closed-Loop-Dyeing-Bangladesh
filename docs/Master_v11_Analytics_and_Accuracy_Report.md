@@ -2,7 +2,7 @@
 ### Deep Empirical Audit · Time-Series Validation · Monotone Physics Constraints
 
 > **Document Class:** Technical Architecture & Model Verification Specification  
-> **Platform Version:** Master™ v11 — AI Closed-Loop Dyeing Intelligence  
+> **Platform Version:** Master™ v11 — Intelligent Dyeing Recipe & Protocol System  
 > **Associated Software Doc ID:** `SM-DASH-V11-SKM-2026`  
 > **Associated Manual Doc ID:** `SM-MAN-V11-SKM-2026`  
 > **Author & Lead Engineer:** SK. MAINUDDIN ([sk.mainuddin745@gmail.com](mailto:sk.mainuddin745@gmail.com))  
@@ -203,4 +203,4 @@ This lifts the top-choice accuracy from **32.2 %** (static unweighted) to **54.6
    Every model in Master™ v11 is fitted on data up to September 12, 2026. The platform displays an automated retraining notice when deployed past 90 days of operation to prevent degradation from industrial concept drift.
 
 ---
-*© 2026 SK. MAINUDDIN. All Rights Reserved. Master™ Closed-Loop Dyeing Intelligence.*
+*© 2026 SK. MAINUDDIN. All Rights Reserved. Master™ Intelligent Dyeing Recipe & Protocol.*

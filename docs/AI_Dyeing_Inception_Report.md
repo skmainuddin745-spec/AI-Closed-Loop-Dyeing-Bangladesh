@@ -1,5 +1,5 @@
 ---
-project: AI Closed-Loop Dyeing
+project: Intelligent Dyeing Recipe & Protocol
 status: draft
 type: technical
 milestone: M1-M2
@@ -7,16 +7,16 @@ tags: [ai-dyeing, technical, draft]
 home: "[000_AI_DYEING_HOME](../docs/000_AI_DYEING_HOME.md)"
 ---
 
-# AI Closed-Loop Dyeing: Inception Report
+# Intelligent Dyeing Recipe & Protocol: Inception Report
 
-**Project Title:** An AI-Driven Closed-Loop Process Control System for Optimizing Resource Consumption in Knit Fabric Dyeing  
+**Project Title:** Intelligent Dyeing Recipe & Protocol System for Optimizing Resource Consumption in Knit Fabric Dyeing  
 **Project Lead:** Research Supervisor (Department of Textile Engineering)  
 **Lead Researcher / Engineer:** SK Mainuddin (sk.mainuddin745@gmail.com)  
 **Research Type:** Applied Industrial Research (Export Wet Processing Sector)
 
 ## 1. Executive Summary
 
-This inception report outlines the foundation for the AI Closed-Loop Dyeing project. Moving from traditional, heuristic-based batch dyeing to a sophisticated, closed-loop AI-driven system, the project addresses critical resource inefficiencies in Bangladesh's textile wet processing sector. It aligns strictly with international standards, having validated its theoretical basis through a PRISMA 2020 systematic review.
+This inception report outlines the foundation for the Intelligent Dyeing Recipe & Protocol project. Moving from traditional, heuristic-based batch dyeing to a sophisticated, closed-loop AI-driven system, the project addresses critical resource inefficiencies in Bangladesh's textile wet processing sector. It aligns strictly with international standards, having validated its theoretical basis through a PRISMA 2020 systematic review.
 
 ## 2. Problem Statement (ECR 2023 Alignment)
 

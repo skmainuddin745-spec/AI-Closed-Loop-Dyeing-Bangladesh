@@ -2,7 +2,7 @@
 ### Tab 25 Econometric Architecture · Multi-Table Joins · First-Pass Failure Drivers
 
 > **Document Class:** Industrial Causal Analysis & Econometric Validation  
-> **Platform Version:** Master™ v11 — AI Closed-Loop Dyeing Intelligence  
+> **Platform Version:** Master™ v11 — Intelligent Dyeing Recipe & Protocol System  
 > **Associated Software Doc ID:** `SM-DASH-V11-SKM-2026`  
 > **Associated Manual Doc ID:** `SM-MAN-V11-SKM-2026`  
 > **Author & Lead Engineer:** SK. MAINUDDIN ([sk.mainuddin745@gmail.com](mailto:sk.mainuddin745@gmail.com))  
@@ -138,4 +138,4 @@ Updated Pre-Flight Risk Score: AUC 0.677 · Average Precision 0.406 (+21.5% AP L
 At the shop floor, the planner displays structured warning chips identifying each active risk driver (e.g., `TNF buyer: +৳4,487 risk premium`, `Prior batch failed on Mc 2014: inspect circulation`, `Light after dark: confirm wash sequence`).
 
 ---
-*© 2026 SK. MAINUDDIN. All Rights Reserved. Master™ Closed-Loop Dyeing Intelligence.*
+*© 2026 SK. MAINUDDIN. All Rights Reserved. Master™ Intelligent Dyeing Recipe & Protocol.*

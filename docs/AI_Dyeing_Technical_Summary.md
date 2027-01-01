@@ -1,8 +1,8 @@
-# AI Closed-Loop Dyeing — Industrial Technical Summary & Baseline Report
+# Intelligent Dyeing Recipe & Protocol — Industrial Technical Summary & Baseline Report
 ### Comprehensive Multi-Unit Telemetry Audit · Verified KPIs · 2026 Industrial Economics
 
 > **Document Class:** Industrial Technical Specification & Field Baseline Report  
-> **Platform Version:** Master™ v11 — AI Closed-Loop Dyeing Intelligence  
+> **Platform Version:** Master™ v11 — Intelligent Dyeing Recipe & Protocol System  
 > **Associated Software Doc ID:** `SM-DASH-V11-SKM-2026`  
 > **Associated Manual Doc ID:** `SM-MAN-V11-SKM-2026`  
 > **Author & Lead Engineer:** SK. MAINUDDIN ([sk.mainuddin745@gmail.com](mailto:sk.mainuddin745@gmail.com))  
@@ -12,7 +12,7 @@
 
 ## 1. Executive Summary
 
-This report establishes the engineering and econometric baseline for the **AI-Driven Closed-Loop Dyeing System** deployed across an export-oriented knit processing facility in Bangladesh. 
+This report establishes the engineering and econometric baseline for the **Intelligent Dyeing Recipe & Protocol System** deployed across an export-oriented knit processing facility in Bangladesh. 
 
 Rather than relying on short-term sampling or vendor estimates, this baseline is synthesised from **9.995 GB of decoded SCADA telemetry** and **88,040 production batches** representing **33.27 Million kilograms of fabric throughput** across **97 industrial dyeing vessels** (59 production machines and 38 sample machines).
 
@@ -122,4 +122,4 @@ The industrial deployment of Master™ follows a structured 24-week engineering 
 | **Phase 7: Constrained Closed-Loop Writeback**| Weeks 23–24 | OPC-UA setpoint adjustments bounded by hard SPC and PLC safety limits (IEC 61511).| 🟡 Scheduled — Final autonomous phase |
 
 ---
-*© 2026 SK. MAINUDDIN. All Rights Reserved. Master™ Closed-Loop Dyeing Intelligence.*
+*© 2026 SK. MAINUDDIN. All Rights Reserved. Master™ Intelligent Dyeing Recipe & Protocol.*

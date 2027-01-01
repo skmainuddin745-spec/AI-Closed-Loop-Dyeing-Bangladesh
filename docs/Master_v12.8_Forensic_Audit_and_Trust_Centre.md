@@ -1,7 +1,7 @@
 # Master™ v12.8 — Forensic Audit, Data-Gap Proofs, Trust Centre & Champion–Challenger Gate
 
 > **Document Class:** Forensic Verification Monograph & Release Audit Specification  
-> **Platform Version:** Master™ v12.8 — AI Closed-Loop Dyeing Intelligence (Release Date: 2026-12-06)  
+> **Platform Version:** Master™ v12.8 — Intelligent Dyeing Recipe & Protocol System (Release Date: 2026-12-06)  
 > **Dashboard Document ID:** `SM-DASH-V12.8-SKM-2026` · Sealed SHA-256: `9b0fb7dd2ae525888d73d87925796f1d9f4243ac1231f4bd026c163e26186f25`  
 > **Manual Document ID:** `SM-MAN-V12.8-SKM-2026` · Sealed SHA-256: `4cf277c7b7cb51bcbc2e2d68add2ac8b011a435ea5aaa19bd7bfcc831f1c620b`  
 > **Author & Copyright Holder:** SK. MAINUDDIN ([sk.mainuddin745@gmail.com](mailto:sk.mainuddin745@gmail.com))  

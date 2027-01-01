@@ -1,6 +1,6 @@
 ---
-title: Master™ AI Closed-Loop Dyeing — Knowledge Base Home (Map of Content)
-project: AI-Driven Closed-Loop Reactive Dyeing Intelligence System
+title: Master™ Intelligent Dyeing Recipe & Protocol — Knowledge Base Home (Map of Content)
+project: Intelligent Dyeing Recipe & Protocol System
 lead_researcher: SK. MAINUDDIN
 contact: sk.mainuddin745@gmail.com
 version: v12.8 (Release: December 2026)
@@ -9,10 +9,10 @@ manual_doc_id: SM-MAN-V12.8-SKM-2026
 tags: [ai-dyeing, MOC, home, master-v12.8, forensic-audit, industrial-analytics]
 ---
 
-# 🧵 Master™ Closed-Loop Dyeing Intelligence — Knowledge Base Home
+# 🧵 Master™ Intelligent Dyeing Recipe & Protocol — Knowledge Base Home
 
 > [!abstract] About This Knowledge Base
-> This repository serves as the complete technical, scientific, and empirical reference for the **Master™ AI-Driven Closed-Loop Dyeing System** developed for Bangladesh's knit-fabric export wet processing sector. 
+> This repository serves as the complete technical, scientific, and empirical reference for the **Master™ Intelligent Dyeing Recipe & Protocol System** developed for Bangladesh's knit-fabric export wet processing sector. 
 > Every deliverable is catalogued below with its verification level:
 > - ✅ **Verified & Measured:** Audited directly from the 9.995 GB proprietary SCADA telemetry archive, 88,040 production report records, or verified model tests.
 > - 🟡 **Projected & Phased:** Forward-looking hardware rollouts, inline sensor pilots, or scenario models.
@@ -96,4 +96,4 @@ tags: [ai-dyeing, MOC, home, master-v12.8, forensic-audit, industrial-analytics]
   - *v11 Archive Lineage:* `SM-DASH-V11-SKM-2026` (`28963eef...3f8`) · `SM-MAN-V11-SKM-2026` (`fe8a808d...130`)
 
 ---
-*© 2026 SK. MAINUDDIN. All Rights Reserved. Master™ Closed-Loop Dyeing Intelligence.*
+*© 2026 SK. MAINUDDIN. All Rights Reserved. Master™ Intelligent Dyeing Recipe & Protocol.*

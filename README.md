@@ -1,9 +1,9 @@
-# Master™ AI-Driven Closed-Loop Dyeing Intelligence System
+# Master™ Intelligent Dyeing Recipe & Protocol System
 ### Industrial Analytics Dashboard & Cryptographic Audit Platform · Bangladesh Knit Textile Export Sector · Version 12.8
 
 > **A complete, field-deployed applied ML, forensic SCADA auditing, and industrial data-engineering platform for Bangladesh's export wet-processing sector. Covers the entire verifiable data lifecycle — from 100% byte-verified decoding of 97,655 binary SCADA controller logs (9.995 GB; 77.88M discrete records) into 12 relational tables with 53 audited multi-table connections, to a monotone-physics AI recipe optimizer, an interactive 28-view analytics workbench featuring the View 27 Trust Centre, a pre-registered Champion–Challenger model gate, a 46-step resumable hash-chained audit system (80.9 / 100 across 6 independent scoring rounds), bilingual natural language compiler (English / বাংলা), and cryptographically sealed digital ownership protection.**
 
-[![Launch Interactive Bilingual Preview](https://img.shields.io/badge/%E2%96%B6%EF%B8%8F%20Launch%20Interactive%20Preview%20(EN%2F%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE)-3%2F29%20Executive%20Views-00C853?style=for-the-badge&logo=googlechrome&logoColor=white)](https://skmainuddin745-spec.github.io/AI-Closed-Loop-Dyeing-Bangladesh/)
+[![Launch Interactive Bilingual Preview](https://img.shields.io/badge/%E2%96%B6%EF%B8%8F%20Launch%20Interactive%20Preview%20(EN%2F%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE)-3%2F29%20Executive%20Views-00C853?style=for-the-badge&logo=googlechrome&logoColor=white)](https://skmainuddin745-spec.github.io/Intelligent-Dyeing-Recipe-Protocol-Bangladesh/)
 
 [![Python 3.12](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![Machine Learning](https://img.shields.io/badge/Ensemble-XGBoost%20%7C%20LightGBM%20%7C%20Ridge-FF6F00)](https://github.com/dmlc/xgboost)
@@ -14,7 +14,7 @@
 [![License](https://img.shields.io/badge/License-All%20Rights%20Reserved%20%7C%20Private%20Core-B71C1C)](LICENSE)
 
 
-> 🔒 **Public Showcase & Private Core Architecture:** A lightweight, domain-locked **Interactive Bilingual Preview Workbench (`EN / বাংলা`)** — enabling Executive Audit KPIs, an illustrative public-benchmark 2026 Tariff Simulator, and the View 27 Trust Centre summary — is hosted at **[https://skmainuddin745-spec.github.io/AI-Closed-Loop-Dyeing-Bangladesh/](https://skmainuddin745-spec.github.io/AI-Closed-Loop-Dyeing-Bangladesh/)**. To protect original intellectual property and factory confidentiality against unauthorized cloning and automated AI scraping, the 6.5 MB factory SCADA database, 4.4 MB trained Recipe v3 model weights, 26 operational telemetry/PLC views, 28-chapter engineering manual, and complete runnable source code are maintained exclusively in `AI-Closed-Loop-Dyeing-Bangladesh-Private` with Root SHA-256 provenance sealed in [`NOTICE`](NOTICE). Verified PhD committees, academic researchers, and prospective employers may request private inspection via [`ACCESS_REQUEST.md`](ACCESS_REQUEST.md) or `sk.mainuddin745@gmail.com`.
+> 🔒 **Public Showcase & Private Core Architecture:** A lightweight, domain-locked **Interactive Bilingual Preview Workbench (`EN / বাংলা`)** — enabling Executive Audit KPIs, an illustrative public-benchmark 2026 Tariff Simulator, and the View 27 Trust Centre summary — is hosted at **[https://skmainuddin745-spec.github.io/Intelligent-Dyeing-Recipe-Protocol-Bangladesh/](https://skmainuddin745-spec.github.io/Intelligent-Dyeing-Recipe-Protocol-Bangladesh/)**. To protect original intellectual property and factory confidentiality against unauthorized cloning and automated AI scraping, the 6.5 MB factory SCADA database, 4.4 MB trained Recipe v3 model weights, 26 operational telemetry/PLC views, 28-chapter engineering manual, and complete runnable source code are maintained exclusively in `AI-Closed-Loop-Dyeing-Bangladesh-Private` with Root SHA-256 provenance sealed in [`NOTICE`](NOTICE). Verified PhD committees, academic researchers, and prospective employers may request private inspection via [`ACCESS_REQUEST.md`](ACCESS_REQUEST.md) or `sk.mainuddin745@gmail.com`.
 
 
 ---
@@ -77,7 +77,7 @@ Traditional dyehouses run **open-loop**: recipes are estimated from laboratory t
 ## 🗂️ System Architecture: 6-Layer Engineering Pipeline
 
 ```
-Master™ Closed-Loop Dyeing Intelligence System
+Master™ Intelligent Dyeing Recipe & Protocol System
 │
 ├── LAYER 1 ─ Data Engineering & Relational Splitting (02_data_science_analysis/)
 │   ├── 9.995 GB binary SCADA telemetry → 12 structured relational tables
@@ -330,7 +330,7 @@ The platform interfaces with factory PLCs through a phased validation staircase:
 ## 📁 Repository Directory Structure
 
 ```
-AI-Closed-Loop-Dyeing-Bangladesh/
+Intelligent-Dyeing-Recipe-Protocol-Bangladesh/
 ├── 02_data_science_analysis/           ← Data engineering, extraction & ANOVA (Scripts 02–22)
 │   ├── 02_trend_analysis.py            ← 6-year trend analysis (2021–2026)
 │   ├── 03_clustering_analysis.py       ← K-Means batch clustering
@@ -384,8 +384,8 @@ AI-Closed-Loop-Dyeing-Bangladesh/
 ### 1. Environment Setup
 ```bash
 # Clone the repository
-git clone https://github.com/skmainuddin745-spec/AI-Closed-Loop-Dyeing-Bangladesh.git
-cd AI-Closed-Loop-Dyeing-Bangladesh
+git clone https://github.com/skmainuddin745-spec/Intelligent-Dyeing-Recipe-Protocol-Bangladesh.git
+cd Intelligent-Dyeing-Recipe-Protocol-Bangladesh
 
 # Create virtual environment and install dependencies
 python -m venv venv
@@ -451,7 +451,7 @@ python 04_AI_recipe_predictor_v3/04_v3_recipe_generator_cli.py \
 The underlying proprietary SCADA dataset, raw controller telemetry, factory identity, signed ownership declarations, and standalone sealed HTML applications (`Ultimate_Master_Analytics_Dashboard_v12.8.html`, `Master_v12.8_Zero_to_One_Master_Manual.html`) are subject to confidentiality obligations under a formal industrial research collaboration agreement and are not published. The code, analytical pipelines, and documentation published in this repository represent the independently developed analytical platform, which is fully reproducible on equivalent industrial PLC controller datasets.
 
 ---
-*© 2024–2026 SK. MAINUDDIN. All Rights Reserved. Master™ Closed-Loop Dyeing Intelligence.*
+*© 2024–2026 SK. MAINUDDIN. All Rights Reserved. Master™ Intelligent Dyeing Recipe & Protocol.*
 
 ---
 

@@ -1,6 +1,6 @@
-# Private Source Code Access Request — AI-Closed-Loop-Dyeing-Bangladesh
+# Private Source Code Access Request — Intelligent-Dyeing-Recipe-Protocol-Bangladesh
 
-This public repository is an **Architecture & Verification Showcase** for **AI-Closed-Loop-Dyeing-Bangladesh** (Field-deployed industrial SCADA forensics, monotone-physics GBDT recipe optimizer, and 28-view Trust Centre (v12.8)).
+This public repository is an **Architecture & Verification Showcase** for **Intelligent-Dyeing-Recipe-Protocol-Bangladesh** (Field-deployed industrial SCADA forensics, monotone-physics GBDT recipe optimizer, and 28-view Trust Centre (v12.8)).
 
 To protect original intellectual property against unauthorized copying, commercial cloning, and automated AI scraping/re-implementation, the full runnable source code is maintained in a **private repository** (`AI-Closed-Loop-Dyeing-Bangladesh-Private`) with its cryptographic SHA-256 build seal published in [`NOTICE`](NOTICE).
 

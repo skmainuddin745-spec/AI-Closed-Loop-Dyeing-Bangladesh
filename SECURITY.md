@@ -1,4 +1,4 @@
-# Security & Intellectual Property Policy — AI-Closed-Loop-Dyeing-Bangladesh
+# Security & Intellectual Property Policy — Intelligent-Dyeing-Recipe-Protocol-Bangladesh
 
 ## Architecture & IP Protection Model
 - **Public Showcase / Private Core:** This public repository holds documentation, verified visual evidence, and cryptographic provenance seals only. Complete proprietary source code and build assets are isolated in a private repository (`AI-Closed-Loop-Dyeing-Bangladesh-Private`) and are not present in this public repository or its Git history.
@@ -9,4 +9,4 @@
 To report a security issue or unauthorized use/reproduction of this work:
 
 - **Email:** `sk.mainuddin745@gmail.com`
-- **Subject:** `[AI-Closed-Loop-Dyeing-Bangladesh Security / IP Notice] <short summary>`
+- **Subject:** `[Intelligent-Dyeing-Recipe-Protocol-Bangladesh Security / IP Notice] <short summary>`
