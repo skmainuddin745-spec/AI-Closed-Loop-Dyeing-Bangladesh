@@ -48,13 +48,13 @@ The project's theoretical basis was validated through a PRISMA 2020 systematic r
 ## 5. Partner Facility  -  Verified Baseline
 
 Production partner: **Partner Industrial Facility, Bangladesh**  
-Data window: January-April 2026 (single-boiler baseline period)
+Data window: Multi-month metered baseline period (dates & sample sizes redacted)
 
 | Metric | Verified Value | Source |
 |--------|---------------|--------|
-| Water intensity | 67.1 L/kg (SD 26.4 L/kg) | 2,332 clean batches, Jun 2026 |
-| Steam intensity | 9.64 kg steam/kg fabric | Metered, Jan-Apr 2026 |
-| Electrical intensity | 1.849 kWh/kg | Metered, Jan-Apr 2026 |
+| Water intensity | 67.1 L/kg (SD 26.4 L/kg) | Metered clean-batch baseline |
+| Steam intensity | 9.64 kg steam/kg fabric | Metered utility baseline |
+| Electrical intensity | 1.849 kWh/kg | Metered utility baseline |
 | Colour error (ΔE₂₀₀₀) | 13.05 ± 2.50 | Pre-intervention baseline |
 | RFT rate | Not yet measured | Pending inline sensor installation |
 

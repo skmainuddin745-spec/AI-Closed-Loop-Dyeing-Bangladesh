@@ -138,7 +138,7 @@ For dyeing AI integration, OPC UA provides the read path (subscribing to process
 
 Modbus RTU (serial RS-485) and Modbus TCP (Ethernet-framed Modbus) remain the dominant interface for inline field sensors (pH probes, conductivity probes, temperature transmitters, flow meters) in industrial environments despite being a 1979-vintage protocol with no native security [24,25]. Modbus has proven durable in the chemically and thermally aggressive dyehouse environment because: (a) virtually all industrial process sensors offer Modbus RTU as a standard output option; (b) the protocol is simple enough to be implemented reliably in low-cost embedded hardware; and (c) the RS-485 physical layer is inherently robust to electrical noise.
 
-In the AI Closed-Loop Dyeing architecture: inline sensors communicate to the edge node via Modbus RTU on a shielded RS-485 trunk (daisy-chain topology, up to 32 devices, 1200 m bus length) with a Modbus-to-Ethernet gateway; the edge node simultaneously maintains an OPC UA client subscription to the process controller. The two data streams are merged in the **Batch Passport assembler** with timestamp synchronisation, producing one complete structured record per batch step that matches the `feature_engineering.py` schema (21 raw inputs → 41 engineered features) [9].
+In the Intelligent Dyeing Recipe & Protocol architecture: inline sensors communicate to the edge node via Modbus RTU on a shielded RS-485 trunk (daisy-chain topology, up to 32 devices, 1200 m bus length) with a Modbus-to-Ethernet gateway; the edge node simultaneously maintains an OPC UA client subscription to the process controller. The two data streams are merged in the **Batch Passport assembler** with timestamp synchronisation, producing one complete structured record per batch step that matches the `feature_engineering.py` schema (21 raw inputs → 41 engineered features) [9].
 
 ### 3.5 The Proprietary Controller Problem: The Most Under-Reported Gap
 
@@ -307,7 +307,7 @@ The Bangladesh dyehouse AI-readiness gap is not primarily algorithmic  -  it is 
 
 1. **Sensor gap:** pH, conductivity, and spectrophotometric inline sensors are absent from most installations. Installing these sensors on a single pilot machine is the highest-value first action.
 2. **Controller interface gap:** Sclavos AquaChron is the largest installed base in Bangladesh and has no public open interface. This gates all closed-loop write-back capability on vendor engagement.
-3. **Data quality gap:** Recipe targets are missing from 2.7% of batches in the AI Closed-Loop Dyeing partner dataset [9], making WER (Water Efficiency Ratio) computation impossible for those batches. Master recipe linkage is a prerequisite for full closed-loop monitoring.
+3. **Data quality gap:** Recipe targets are missing from a small subset (**2.7%**) of batches in the Intelligent Dyeing Recipe & Protocol partner dataset [9], making WER (Water Efficiency Ratio) computation impossible for those batches. Master recipe linkage is a prerequisite for full closed-loop monitoring.
 4. **Metering gap:** Per-machine energy sub-metering is absent; only factory-aggregate utility data is available. Without per-machine attribution, AI-delivered energy savings cannot be measured.
 
 ### 8.2 Prioritised Intervention Sequence
@@ -454,7 +454,7 @@ This review has systematically characterised the integration gap between AI algo
 
 [36] Omega Engineering. (2024). *PT100 immersion probe installation guide for dyeing machines.* omegaeng.co.uk.
 
-[37] AI Closed-Loop Dyeing Energy Baseline. (2026). *Verified energy metrics  -  Partner Industrial Facility, Jan-Apr 2026.* applied industrial research project internal report.
+[37] Intelligent Dyeing Recipe & Protocol Energy Baseline. (2026). *Verified energy metrics  -  Partner Industrial Facility.* applied industrial research project internal report.
 
 [38] Mnih, V. et al. (2015). *Human-level control through deep reinforcement learning.* Nature, 518, 529-533.
 

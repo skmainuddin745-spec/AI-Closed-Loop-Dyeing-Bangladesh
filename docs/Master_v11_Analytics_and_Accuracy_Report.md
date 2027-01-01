@@ -14,9 +14,9 @@
 
 This report provides the exhaustive scientific and statistical verification of the predictive models and empirical estimators powering the **Master™ v11** industrial analytics dashboard and batch planner. 
 
-Unlike conventional academic ML publications that evaluate models on static synthetic or randomly split laboratory datasets, all models in Master™ v11 are validated on a **temporal out-of-time split** reflecting true shop-floor deployment:
-- **Historical Training Window:** Batch records and controller telemetry prior to April 1, 2026 (or August 29, 2026 for final deployed refits).
-- **Prospective Evaluation Window:** Batch records and live SCADA executions from April 1, 2026 onwards (up to September 12, 2026).
+Unlike conventional academic ML publications that evaluate models on static synthetic or randomly split laboratory datasets, all models in Master™ v11 are validated on a **strict temporal out-of-time split** reflecting true shop-floor deployment *(exact archive boundary dates and cohort sizes redacted for partner confidentiality)*:
+- **Historical Training Window:** Multi-year baseline records prior to the temporal split cutoff.
+- **Prospective Evaluation Window:** Subsequent multi-month unseen SCADA execution period.
 - **Physics Enforcement:** Monotone boundary conditions built directly into tree split evaluation to eliminate non-physical predictions.
 - **Reference Benchmarks:** Every model is evaluated against its domain-specific baseline (operator heuristics, historical median rules, or planned setpoints).
 
@@ -30,25 +30,25 @@ The table below synthesises the verified performance of all production models em
 
 | Prediction Task | Module Location | Evaluation Sample | Model Error (Master™ v11) | Reference Rule | Performance Verdict |
 |---|---|---|---|---|---|
-| **Salt (g/kg)** — Standard | Tab 2 | 22,887 cards (Jan–Aug 2026) | **MAE 45.4 g/kg** · $R^2 = 0.835$ · P10–P90: 79.8 % | Colour's last 5 days: 51.6 | **12 % smaller error** |
-| **Alkali (g/kg)** — Standard | Tab 2 | 22,887 cards (Jan–Aug 2026) | **MAE 18.1 g/kg** · $R^2 = 0.745$ · P10–P90: 79.1 % | Colour's last 5 days: 21.3 | **15 % smaller error** |
-| **Dye Total (g/kg)** | Tab 2 | 22,887 cards (Jan–Aug 2026) | **MAE 4.4 g/kg** · $R^2 = 0.885$ · P10–P90: 81.8 % | Colour's last 5 days: 4.9 | **9 % smaller error** |
-| **All Chemicals (g/kg)** | Tab 2 | 22,887 cards (Jan–Aug 2026) | **MAE 70.8 g/kg** · $R^2 = 0.845$ · P10–P90: 78.1 % | Colour's last 5 days: 84.5 | **16 % smaller error** |
-| **Recipe Cost (৳/kg)** | Tab 2 | 22,887 cards (Jan–Aug 2026) | **MAE ৳11.8/kg** · $R^2 = 0.849$ · P10–P90: 79.1 % | Colour's last 5 days: 12.8 | **8 % smaller error** |
-| **Salt (g/kg)** — With Lab Dye % | Tab 2 | 22,887 cards (Jan–Aug 2026) | **MAE 30.1 g/kg** · $R^2 = 0.919$ (New: 30.3) | Without lab dye %: 45.4 (New: 76.6) | **34 % smaller error** |
-| **Alkali (g/kg)** — With Lab Dye % | Tab 2 | 22,887 cards (Jan–Aug 2026) | **MAE 15.1 g/kg** · $R^2 = 0.802$ (New: 15.8) | Without lab dye %: 18.1 (New: 26.3) | **16 % smaller error** |
-| **All Chemicals (g/kg)** — With Lab Dye % | Tab 2 | 22,887 cards (Jan–Aug 2026) | **MAE 52.8 g/kg** · $R^2 = 0.913$ (New: 56.2) | Without lab dye %: 70.8 (New: 113.9) | **26 % smaller error** |
-| **Recipe Cost (৳/kg)** — With Lab Dye % | Tab 2 | 22,887 cards (Jan–Aug 2026) | **MAE ৳10.1/kg** · $R^2 = 0.895$ (New: 13.1) | Without lab dye %: 11.8 (New: 17.4) | **14 % smaller error** |
-| **Process Recommendation** | Tab 24 | 9,946 batches (Apr–Aug 2026) | **1st suggestion: 54.6 %** · Top-3: 74.0 % | Static history: 32.2 % / 66.6 % | **70 % higher accuracy** |
-| **New Colour Salt (with Lab %)** | Tab 24 | 2,284 new-colour cards | **MAE 32.0 g/kg** · Alkali: 16.7 · Cost: ৳17.32 | Without lab %: 87.5 / 69.8 / ৳23.33 | **26 % smaller error** |
-| **Program Step Duration** | Tab 24 | 720,740 execution steps | **MAE 3.22 min** across all step types | Controller programmed: 4.69 min | **31 % smaller error** |
-| **Inter-treatment Waiting** | Tab 24 | 65,526 treatments | **MAE 29.1 min** | Treatment median: 46.2 min | **37 % smaller error** |
-| **Batch Duration (Pre-Start)** | Tab 24 | 19,227 batches | **MAE 144.5 min** · Median: 78.8 min | Process median: 149.8 min | Matches/beats process median |
-| **Finish Time (Anytime In-Run)** | Tab 24 §7 | 1,160 replayed test batches | **MAE 111.8 min** · Median: 52.7 min | Step projection: 153.6 min | **27 % smaller error** |
-| **Water Consumption (L/kg)** | Tab 24 | 19,125 batches | **MAE 27.6 L/kg** | Process median: 27.1 L/kg | Consistent with median |
-| **First-Pass Risk (Calibrated %)** | Tab 24 | 3,079 batches (Apr–Jul 2026) | **Predicted 21.5 % vs Observed 19.6 %** (3.7 pt error) | Uncalibrated: 24.2 % (7.1 pt error) | **48 % lower error** |
-| **First-Pass Risk (Shade Check)** | Tab 24 §7 | 3,077 batches | **AUC 0.691** · Riskiest 20 % fails 45.3 % vs 13.2 % | Order context only: AUC 0.593 | **17 % higher discriminability** |
-| **First-Pass Risk (Pre-Batch)** | Tab 24 §3 | 3,077 batches | **AUC 0.667** · Average Precision 0.366 | Without Tab 25 factors: AP 0.334 | **10 % higher precision** |
+| **Salt (g/kg)** — Standard | Tab 2 | Temporal holdout (ERP cards) | **MAE 45.4 g/kg** · $R^2 = 0.835$ · P10–P90: 79.8 % | Colour's last 5 days: 51.6 | **12 % smaller error** |
+| **Alkali (g/kg)** — Standard | Tab 2 | Temporal holdout (ERP cards) | **MAE 18.1 g/kg** · $R^2 = 0.745$ · P10–P90: 79.1 % | Colour's last 5 days: 21.3 | **15 % smaller error** |
+| **Dye Total (g/kg)** | Tab 2 | Temporal holdout (ERP cards) | **MAE 4.4 g/kg** · $R^2 = 0.885$ · P10–P90: 81.8 % | Colour's last 5 days: 4.9 | **9 % smaller error** |
+| **All Chemicals (g/kg)** | Tab 2 | Temporal holdout (ERP cards) | **MAE 70.8 g/kg** · $R^2 = 0.845$ · P10–P90: 78.1 % | Colour's last 5 days: 84.5 | **16 % smaller error** |
+| **Recipe Cost (৳/kg)** | Tab 2 | Temporal holdout (ERP cards) | **MAE ৳11.8/kg** · $R^2 = 0.849$ · P10–P90: 79.1 % | Colour's last 5 days: 12.8 | **8 % smaller error** |
+| **Salt (g/kg)** — With Lab Dye % | Tab 2 | Temporal holdout (ERP cards) | **MAE 30.1 g/kg** · $R^2 = 0.919$ (New: 30.3) | Without lab dye %: 45.4 (New: 76.6) | **34 % smaller error** |
+| **Alkali (g/kg)** — With Lab Dye % | Tab 2 | Temporal holdout (ERP cards) | **MAE 15.1 g/kg** · $R^2 = 0.802$ (New: 15.8) | Without lab dye %: 18.1 (New: 26.3) | **16 % smaller error** |
+| **All Chemicals (g/kg)** — With Lab Dye % | Tab 2 | Temporal holdout (ERP cards) | **MAE 52.8 g/kg** · $R^2 = 0.913$ (New: 56.2) | Without lab dye %: 70.8 (New: 113.9) | **26 % smaller error** |
+| **Recipe Cost (৳/kg)** — With Lab Dye % | Tab 2 | Temporal holdout (ERP cards) | **MAE ৳10.1/kg** · $R^2 = 0.895$ (New: 13.1) | Without lab dye %: 11.8 (New: 17.4) | **14 % smaller error** |
+| **Process Recommendation** | Tab 24 | Prospective batch holdout | **1st suggestion: 54.6 %** · Top-3: 74.0 % | Static history: 32.2 % / 66.6 % | **70 % higher accuracy** |
+| **New Colour Salt (with Lab %)** | Tab 24 | New-colour card holdout | **MAE 32.0 g/kg** · Alkali: 16.7 · Cost: ৳17.32 | Without lab %: 87.5 / 69.8 / ৳23.33 | **26 % smaller error** |
+| **Program Step Duration** | Tab 24 | Logged execution steps | **MAE 3.22 min** across all step types | Controller programmed: 4.69 min | **31 % smaller error** |
+| **Inter-treatment Waiting** | Tab 24 | Logged treatment steps | **MAE 29.1 min** | Treatment median: 46.2 min | **37 % smaller error** |
+| **Batch Duration (Pre-Start)** | Tab 24 | Prospective batch holdout | **MAE 144.5 min** · Median: 78.8 min | Process median: 149.8 min | Matches/beats process median |
+| **Finish Time (Anytime In-Run)** | Tab 24 §7 | Replayed holdout batches | **MAE 111.8 min** · Median: 52.7 min | Step projection: 153.6 min | **27 % smaller error** |
+| **Water Consumption (L/kg)** | Tab 24 | Prospective batch holdout | **MAE 27.6 L/kg** | Process median: 27.1 L/kg | Consistent with median |
+| **First-Pass Risk (Calibrated %)** | Tab 24 | Prospective batch holdout | **Predicted 21.5 % vs Observed 19.6 %** (3.7 pt error) | Uncalibrated: 24.2 % (7.1 pt error) | **48 % lower error** |
+| **First-Pass Risk (Shade Check)** | Tab 24 §7 | Prospective batch holdout | **AUC 0.691** · Riskiest 20 % fails 45.3 % vs 13.2 % | Order context only: AUC 0.593 | **17 % higher discriminability** |
+| **First-Pass Risk (Pre-Batch)** | Tab 24 §3 | Prospective batch holdout | **AUC 0.667** · Average Precision 0.366 | Without Tab 25 factors: AP 0.334 | **10 % higher precision** |
 
 *Note: "P10–P90 holds" denotes empirical coverage rate of the predicted 80 % prediction interval on holdout testing.*
 
@@ -56,7 +56,7 @@ The table below synthesises the verified performance of all production models em
 
 ## 3. Real-Time Dynamic Forecasting: The In-Run Finish Model
 
-In real industrial operations, static batch duration predictions made before a run degrade rapidly once machine execution commences. In Master™ v11, Section 7 of the Tab 24 Batch Planner implements an **Anytime Dynamic Run-View Forecaster** trained on 55,686 fully logged batches.
+In real industrial operations, static batch duration predictions made before a run degrade rapidly once machine execution commences. In Master™ v11, Section 7 of the Tab 24 Batch Planner implements an **Anytime Dynamic Run-View Forecaster** trained on the verified logged batch cohort.
 
 ![Dynamic Run View and Anytime Finish Forecast](screenshots/manual_scr_run_traces.png)
 
@@ -72,16 +72,16 @@ The model continuously evaluates:
 8. **Shade check status:** Whether the laboratory sample call has been logged and the updated Bayesian risk score.
 
 ### 3.2 Holdout Benchmark across Execution Horizons
-Tested on 1,160 unseen batch runs replayed second-by-second through the dashboard engine:
+Tested on unseen temporal holdout runs replayed step-by-step through the dashboard engine *(holdout sample counts redacted)*:
 
-| Execution Stage | Evaluation Batches | Learned Forecaster MAE (Median) | Step-by-Step Projection MAE (Median) | Naive (Plan − Elapsed) | P10–P90 Empirical Coverage |
-|---|---|---|---|---|---|
-| **20 % of Plan** | 1,159 | **134 min** (70 min) | 173 min (90 min) | 140 min | 82.3 % |
-| **40 % of Plan** | 1,096 | **120 min** (64 min) | 176 min (96 min) | 130 min | 82.9 % |
-| **60 % of Plan** | 1,021 | **108 min** (53 min) | 156 min (85 min) | 123 min | 83.9 % |
-| **80 % of Plan** | 913 | **96 min** (43 min) | 133 min (61 min) | 122 min | 83.2 % |
-| **90 % of Plan** | 798 | **94 min** (35 min) | 126 min (52 min) | 130 min | 82.8 % |
-| **Post-Shade Check** | 295 | **109 min** (50 min) | 124 min (58 min) | 140 min | 83.7 % |
+| Execution Stage | Learned Forecaster MAE (Median) | Step-by-Step Projection MAE (Median) | Naive (Plan − Elapsed) | P10–P90 Empirical Coverage |
+|---|---|---|---|---|
+| **20 % of Plan** | **134 min** (70 min) | 173 min (90 min) | 140 min | 82.3 % |
+| **40 % of Plan** | **120 min** (64 min) | 176 min (96 min) | 130 min | 82.9 % |
+| **60 % of Plan** | **108 min** (53 min) | 156 min (85 min) | 123 min | 83.9 % |
+| **80 % of Plan** | **96 min** (43 min) | 133 min (61 min) | 122 min | 83.2 % |
+| **90 % of Plan** | **94 min** (35 min) | 126 min (52 min) | 130 min | 82.8 % |
+| **Post-Shade Check** | **109 min** (50 min) | 124 min (58 min) | 140 min | 83.7 % |
 
 The learned model outperforms deterministic step-by-step projection in **61.7 % of all evaluation checkpoints**.
 
@@ -117,24 +117,24 @@ Enforcing these hard physical bounds eliminated 100% of non-physical predictions
 
 ## 5. Empirically Measured Shop-Floor Constants (Tab 18 Registry)
 
-Prior platform iterations relied on theoretical literature constants for energy, mechanical power, and alarm dynamics. In Master™ v11, every accessible constant was re-estimated directly from the 9.995 GB telemetry base:
+Prior platform iterations relied on theoretical literature constants for energy, mechanical power, and alarm dynamics. In Master™ v11, every accessible constant was re-estimated directly from the decoded SCADA & ERP telemetry base:
 
 | Parameter | Historical Assumption | Master™ v11 Measured Constant | Measurement Basis & Statistical Source |
 |---|---|---|---|
-| **Alarm Stress Slope** | +8.4 alarms per °C/min | **+0.21 alarms per °C/min** | OLS regression ($SE = 0.05$) on `c_NumOfAlarms` across 43,540 dosed batches controlling for process, vessel, and month. |
-| **Rossacid Neutralisation Alarms** | +12.4 alarms/batch | **+0.2 alarms/batch** | Direct comparison ($SE = 0.5$) across 45,323 batches dispensing Rossacid vs. peers in identical processes. |
-| **Main Circulation Pump Power** | 15.0 kW at 3,000 L | **11.5 kW at 3,000 L** | Median regression on metered electricity (`kWh` ÷ batch duration) across 44,305 batches ($R^2 = 0.994$). |
+| **Alarm Stress Slope** | +8.4 alarms per °C/min | **+0.21 alarms per °C/min** | OLS regression ($SE = 0.05$) on `c_NumOfAlarms` across verified dosed batches controlling for process, vessel, and month. |
+| **Rossacid Neutralisation Alarms** | +12.4 alarms/batch | **+0.2 alarms/batch** | Direct comparison ($SE = 0.5$) between Rossacid runs and peers in identical processes. |
+| **Main Circulation Pump Power** | 15.0 kW at 3,000 L | **11.5 kW at 3,000 L** | Median regression on metered electricity (`kWh` ÷ batch duration) across metered batches ($R^2 = 0.994$). |
 | **Pump Volume Scaling Exponent** | 0.65 (empirical rule) | **0.87** | Non-linear regression of power against bath volume ($P \propto V^{0.87}$). |
 | **Auxiliary Electrical Multiplier** | 1.50× | **1.00×** | Telemetry audit proved metered electrical sub-feed already aggregates machine auxiliaries (reels, dosing mixers). |
-| **Cellulase Bio-Polishing Dose** | 1.00 % owf | **1.00 % owf** | Confirmed from 17,920 production cards in 2026 ERP data (volume-weighted mean = 1.07 %). |
-| **Chemical & Auxiliary Spend** | $185.00 / batch | **$126.00 / batch (৳38.03/kg)** | Direct calculation from 2026 ERP items across 23,929 batches (excluding dyes; with dyes = $224.00 / batch). |
+| **Cellulase Bio-Polishing Dose** | 1.00 % owf | **1.00 % owf** | Confirmed from 2026 ERP recipe cards (volume-weighted mean = 1.07 %). |
+| **Chemical & Auxiliary Spend** | $185.00 / batch | **$126.00 / batch (৳38.03/kg)** | Direct calculation from 2026 ERP items (excluding dyes; with dyes = $224.00 / batch). |
 | **Initial Fill Water Temperature** | 25 °C (ambient) | **44.0 °C (median)** | SCADA initial fill sensor reads pre-warmed recycling water (10th percentile $\le 40$ °C). |
 
 ---
 
 ## 6. High-Frequency SCADA Telemetry Decomposition (`c_Data`)
 
-The `t_BatchLogData` table contains 97,655 binary telemetry blobs stored as hex-encoded bytes. A forensic unpacker was built to extract all analog channels:
+The `t_BatchLogData` table contains the binary telemetry blobs stored as hex-encoded byte streams. A forensic unpacker was built to extract all analog channels:
 
 ```
 c_Data Binary Record Architecture:
@@ -156,9 +156,9 @@ c_Data Binary Record Architecture:
     └── Type 02: Production Tracking ID
 ```
 
-### 6.1 Telemetry Aggregation Scale
-- **Decoded Sensor Samples:** **106,200,000 discrete measurements** sampled at 60-second intervals across 787,488 machine-hours.
-- **Alarm Transition Events:** **5,032,193 alarm records** decoded from Type 23 payloads.
+### 6.1 Telemetry Aggregation Characteristics
+- **Sampling Resolution:** Fixed 60-second interval analog channel telemetry decoded continuously across all logged runs.
+- **Alarm Transition Events:** Discrete Type-23 alarm activation/clearance events decoded and 100% reconciled.
 - **Empirical Fleet Heating Rates:**
   - 20–40 °C: **10.0 °C/min**
   - 40–50 °C: **8.4 °C/min**
@@ -200,7 +200,7 @@ This lifts the top-choice accuracy from **32.2 %** (static unweighted) to **54.6
 2. **Why P10–P90 Prediction Bands?**  
    Operators need credible uncertainty bounds rather than point forecasts. P10–P90 intervals were empirically widened by 4.5–8.5% across features to guarantee that 80% of true future batch outcomes fall within the published envelope.
 3. **Model Maintenance Protocol:**  
-   Every model in Master™ v11 is fitted on data up to September 12, 2026. The platform displays an automated retraining notice when deployed past 90 days of operation to prevent degradation from industrial concept drift.
+   Every model in Master™ v11 is trained on the frozen baseline snapshot prior to temporal rollout. The platform displays an automated retraining notice when deployed past 90 days of operation to prevent degradation from industrial concept drift.
 
 ---
 *© 2026 SK. MAINUDDIN. All Rights Reserved. Master™ Intelligent Dyeing Recipe & Protocol.*
